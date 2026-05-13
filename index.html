@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ficha 4° Aniversario - La Bombonera de Río Seco</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+</head>
+<body>
+
+            <!-- Colócalo justo debajo de la etiqueta <body> -->
+        <audio id="audioAniversario" loop muted playsinline hidden>
+            <source src="Audio.mp4" type="audio/mp4">
+        </audio>
+
+    <div class="ficha-container" id="ficha">
+        <!-- Capa de brillo animado -->
+        <div class="glass-shine"></div>
+
+        <!-- Honor al Aniversario -->
+        <div class="aniversario-badge">🏆 4° ANIVERSARIO 🏆</div>
+
+        <header class="ficha-header">
+            <div class="logo-placeholder">⚽</div>
+            <h1>LA BOMBONERA DE RÍO SECO</h1>
+            <p class="tagline">EDICIÓN ESPECIAL CONMEMORATIVA</p>
+        </header>
+
+        <main class="ficha-body">
+            <section class="info-principal">
+                <div class="dato">
+                    <label>Nombre del Equipo</label>
+                    <span id="nombreEquipo">DEFENSOR DE RIO SECO</span>
+                </div>
+            </section>
+
+            <section class="info-detalles">
+                <table>
+                    <tr>
+                        <th>Categoría</th>
+                        <td id="categoria">Libre</td>
+                    </tr>
+                    <tr>
+                        <th>Delegado</th>
+                        <td id="delegado">Wilder olazabal</td>
+                    </tr>
+                    <tr>
+                        <th>Año Torneo</th>
+                        <td>2026</td>
+                    </tr>
+                </table>
+            </section>
+
+            <div class="footer-ficha">
+                <!-- Reemplaza el div del qr-box por este -->
+                    <div class="qr-box">
+                    <div id="qrcode"></div>
+</div>
+                <div class="stamp">VERIFICADO</div>
+            </div>
+
+            <div class="honor-text">
+                "Cuatro años haciendo historia en cada rincón de Río Seco"
+            </div>
+        </main>
+    </div>
+
+    <div class="controles">
+        <button onclick="generarCarnet()">GENERAR FICHA DIGITAL</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
